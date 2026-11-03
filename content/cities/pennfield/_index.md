@@ -1,6 +1,6 @@
 ---
 title: Pennfield
 url: /pennfield/
-latitude: 45.117
-longitude: -66.708
+latitude: 45.123
+longitude: -66.668
 ---
