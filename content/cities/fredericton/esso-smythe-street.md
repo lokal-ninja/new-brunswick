@@ -1,5 +1,5 @@
 ---
 title: "Esso"
-url: /grand-falls/esso/
+url: /fredericton/esso-smythe-street/
 shop: convenience
 ---
